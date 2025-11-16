@@ -1,0 +1,12 @@
+streamlit==1.50.0
+pandas
+requests
+python-dotenv
+schedule
+pydantic
+pymysql         
+langchain
+langchain-groq
+apify-client
+flask
+google-search-results
